@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Asesor Comercial y Tecnológico | Alianza Ferretería San Juan</title>
+  <meta name="description" content="Representación comercial, tecnología, catálogo digital y captación de constructoras para Ferretería San Juan." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav><div class="brand">San Juan Partner</div><a href="#contacto" class="btn small">Solicitar reunión</a></nav>
+    <div class="hero-grid">
+      <div>
+        <span class="tag">Alianza comercial + servicios TI</span>
+        <h1>Representación para captar constructoras, inversionistas y compradores de madera</h1>
+        <p>Propuesta para Juan y Ferretería San Juan: ventas B2B, catálogo digital, video comercial, CRM de clientes, APP de madera y asesoría tecnológica para escalar el negocio.</p>
+        <div class="actions">
+          <a class="btn" href="https://wa.me/56931951437?text=Hola%2C%20quiero%20cotizar%20productos%20de%20Ferreter%C3%ADa%20San%20Juan">Cotizar por WhatsApp</a>
+          <a class="btn ghost" href="#catalogo">Ver catálogo</a>
+        </div>
+      </div>
+      <div class="photo-stack">
+        <img src="assets/madera_1.png" alt="Madera pino seco cepillado" />
+        <img src="assets/arcilla_2.jpeg" alt="Productos de arcilla" />
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="section intro">
+      <h2>Qué ofrezco como vendedor y asesor tecnológico</h2>
+      <div class="cards four">
+        <article><h3>Captación B2B</h3><p>Base de datos de empresarios, visitas a eventos, búsqueda de constructoras y seguimiento comercial.</p></article>
+        <article><h3>Catálogo digital</h3><p>Productos de madera, arcilla y ferretería con fichas, precios referenciales y botón de cotización.</p></article>
+        <article><h3>Web + CRM</h3><p>Registro de clientes, vendedores por código, estados de cotización, reportes y respaldo.</p></article>
+        <article><h3>APP madera + RA</h3><p>Demo para ver madera en pared/obra desde el celular, secretaria virtual y presupuestos en línea.</p></article>
+      </div>
+    </section>
+    <section id="catalogo" class="section dark">
+      <h2>Catálogo destacado de productos</h2>
+      <p class="muted">Datos base desde archivos Excel entregados. Valores referenciales, sujetos a stock, IVA, despacho y confirmación comercial.</p>
+      <div class="filters"><button data-filter="todos" class="active">Todos</button><button data-filter="maderas">Maderas</button><button data-filter="arcillas">Arcillas</button></div>
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+    <section class="section split">
+      <div><h2>Modelo de trabajo de 3 meses</h2><p>Gestión semanal con reportes por correo, grupo WhatsApp para preguntas, reuniones con clientes y entrega de oportunidades comerciales calificadas.</p></div>
+      <div class="timeline"><div><b>Mes 1</b><span>Web, catálogo, base CRM y campaña inicial</span></div><div><b>Mes 2</b><span>Eventos, redes, reuniones y cotizaciones B2B</span></div><div><b>Mes 3</b><span>APP demo, automatización y cierre de alianzas</span></div></div>
+    </section>
+    <section class="section pricing">
+      <h2>Planes conversables</h2>
+      <div class="cards three">
+        <article><span>Base</span><h3>$350.000 / mes</h3><p>Representación comercial, agenda de clientes, catálogo simple y reporte semanal.</p></article>
+        <article class="featured"><span>Recomendado</span><h3>$450.000 / mes</h3><p>Incluye web, catálogo digital, videos cortos, redes, CRM de prospectos y eventos.</p></article>
+        <article><span>Crecimiento</span><h3>$600.000 / mes</h3><p>Incluye demo APP, secretaria virtual, automatización, tablero de ventas y prototipo RA.</p></article>
+      </div>
+      <p class="note">Se sugiere contrato de 3 meses renovable + comisión por venta cerrada o contrato con constructora.</p>
+    </section>
+    <section id="contacto" class="section contact">
+      <h2>Formulario de oportunidades</h2>
+      <form id="leadForm">
+        <input name="nombre" placeholder="Nombre" required />
+        <input name="empresa" placeholder="Empresa / Constructora" required />
+        <input name="telefono" placeholder="Teléfono" required />
+        <input name="correo" placeholder="Correo" />
+        <select name="interes"><option>Maderas</option><option>Arcillas</option><option>Ferretería</option><option>Alianza / inversión</option></select>
+        <textarea name="mensaje" placeholder="Describe lo que necesitas cotizar"></textarea>
+        <button class="btn" type="submit">Enviar por WhatsApp</button>
+      </form>
+    </section>
+  </main>
+  <a class="float" href="https://wa.me/56931951437?text=Hola%2C%20quiero%20cotizar%20madera%20o%20materiales%20para%20construcci%C3%B3n">WhatsApp</a>
+  <script src="app.js"></script>
+</body>
+</html>
